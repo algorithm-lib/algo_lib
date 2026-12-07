@@ -1,7 +1,14 @@
+/*
+    Algorithm: LCA
+    Author: Garzzza7
+    Source: stanford lectures + the Internet
+    Description:
+    Status: Tested on: https://judge.yosupo.jp/problem/lca
+    Complexity:
+    Remarks:
+*/
 #include <vector>
 using namespace std;
-
-// tested on: https://judge.yosupo.jp/problem/lca
 
 template <typename T = int>
 struct lca {

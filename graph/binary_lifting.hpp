@@ -1,7 +1,7 @@
 /*
     Algorithm: Binary Lifting
     Author: Garzzza7
-    Source:
+    Source: the Internet
     Description: log time queries for ancestry
     Status: Used but Untested
     Complexity:

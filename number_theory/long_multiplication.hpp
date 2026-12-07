@@ -1,11 +1,11 @@
 /*
-   Algorithm: Long Multiplication
-   Author: Jan
-   Source:
-   Description:
-   Status: Untested
-   Complexity:
-   Remarks:
+    Algorithm: Long Multiplication
+    Author: Jan
+    Source:
+    Description:
+    Status: Untested
+    Complexity:
+    Remarks:
 */
 #pragma once
 #include "big_int.hpp"

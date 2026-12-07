@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source: the Internet
     Description:
-    Status:
+    Status: Untested by seems fine
     Complexity:
     Remarks: Fucntion work ONLY on valid expressions , add a way to validate an expression
 */

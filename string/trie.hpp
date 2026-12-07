@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source: wikipedia + stanford lectures
     Description:
-    Status: tested on: https://dmoj.ca/problem/fhc15c1p2 , also it is a part of aho_corasick
+    Status: Tested on: https://dmoj.ca/problem/fhc15c1p2 , also it is a part of aho_corasick
     Complexity:
     Remarks: ALPHA_SIZE is the alphabet size , BASE stands for the starting letter of the alphabet
     97 = 'a' , 65 = 'A'

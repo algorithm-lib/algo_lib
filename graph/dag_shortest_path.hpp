@@ -1,3 +1,12 @@
+/*
+    Algorithm: Shortest path in a DAG
+    Author: Garzzza7
+    Source: Cormen afaik
+    Description:
+    Status: Untested
+    Complexity:
+    Remarks:
+*/
 #include <algorithm>
 #include <vector>
 using namespace std;

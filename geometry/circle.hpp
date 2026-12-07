@@ -63,22 +63,3 @@ struct circle {
 
     // TODO: expand
 };
-
-// int main(void) {
-//     int n;
-//     std::cin >> n;
-//     std::vector<circle<int>> vec(n);
-//     for (auto &&v : vec) {
-//         int a, b, c;
-//         std::cin >> a >> b >> c;
-//         circle<int> cc(a, b, c);
-//         v = cc;
-//     }
-//     for (int i = 0; i < n; i++) {
-//         for (int j = i + 1; j < n; j++) {
-//             std::cout << vec[i].is_kiss(vec[j]) << "\n";
-//         }
-//     }
-//
-//     return 0;
-// }

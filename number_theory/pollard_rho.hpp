@@ -1,11 +1,11 @@
 /*
-   Algorithm: Pollard's rho prime factorization with many various functions
-   Author: Garzzza7
-   Source: too much to count
-   Description:
-   Status: Tested on: https://judge.yosupo.jp/problem/factorize
-   Complexity:
-   Remarks:
+    Algorithm: Pollard's rho prime factorization with many various functions
+    Author: Garzzza7
+    Source: too much to count
+    Description:
+    Status: Tested on: https://judge.yosupo.jp/problem/factorize
+    Complexity:
+    Remarks:
 */
 #include <algorithm>
 #include <map>

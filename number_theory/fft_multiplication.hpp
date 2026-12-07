@@ -1,11 +1,11 @@
 /*
-   Algorithm: FFT
-   Author: Jan
-   Source:
-   Description:
-   Status: Untested but seems to work
-   Complexity:
-   Remarks:
+    Algorithm: FFT
+    Author: Jan
+    Source:
+    Description:
+    Status: Untested but seems to work
+    Complexity:
+    Remarks:
 */
 #pragma once
 #include <algorithm>

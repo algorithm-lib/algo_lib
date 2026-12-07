@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source: Cormen + the Internet
     Description: return true if there is a negative cycle
-    Status:
+    Status: Used a few times
     Complexity:
     Remarks: if there is a cycle then shortest_path runs indefinitely for those that need to hear it
 */

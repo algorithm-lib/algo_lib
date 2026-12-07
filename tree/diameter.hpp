@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source: the Internet
     Description:
-    Status:
+    Status: Tested by hand
     Complexity:
     Remarks:
 */

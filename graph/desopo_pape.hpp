@@ -1,9 +1,9 @@
 /*
     Algorithm: Desopo-Pape SSSP
     Author: Garzzza7
-    Source:
+    Source: the Internet
     Description:
-    Status:
+    Status: Untested
     Complexity:
     Remarks:
 */
@@ -80,20 +80,3 @@ struct desopo_pape {
         return sp;
     }
 };
-
-// int main(void) {
-//     int n, m;
-//     std::cin >> n >> m;
-//     desopo_pape graph(n);
-//     for (int i = 0; i < m; i++) {
-//         int p, v, w;
-//         std::cin >> p >> v >> w;
-//         graph.add_edge(p, v, w);
-//     }
-//     graph.run(1);
-//     for (int i = 1; i < static_cast<int>(graph.distance.size()); i++)
-//         std::cout << i << ": " << graph.get_cost(i) << "\n";
-//     graph.get_path(1, 3);
-//
-//     return 0;
-// }

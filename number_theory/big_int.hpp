@@ -1,5 +1,5 @@
 /*
-    Algorithm: Big Int
+    Algorithm: Big Int class
     Author: Jan
     Source:
     Description:

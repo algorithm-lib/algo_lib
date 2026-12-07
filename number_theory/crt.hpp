@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source:
     Description:
-    Status:
+    Status: Untested
     Complexity:
     Remarks:
 */
@@ -36,17 +36,3 @@ T crt(const vector<pair<T, T>> &vec) {
     }
     return buff;
 }
-
-// int main(void) {
-//     int n;
-//     std::cin >> n;
-//     std::vector<std::pair<int, int>> vec(n);
-//     for (int i = 0; i < n; i++) {
-//         int aa, bb;
-//         std::cin >> aa >> bb;
-//         vec[i] = {aa, bb};
-//     }
-//     std::cout << crt(vec) << "\n";
-//
-//     return 0;
-// }

@@ -1,3 +1,12 @@
+/*
+    Algorithm: dp regex / wildcard
+    Author: Garzzza7
+    Source: the Internet
+    Description:
+    Status: Untested
+    Complexity:
+    Remarks:
+*/
 #include <string>
 #include <vector>
 using namespace std;
@@ -24,14 +33,3 @@ bool dp_regex(const string &s1, const string &s2) {
     }
     return dp[n1 - 1][n2 - 1];
 }
-
-// int main(void) {
-//     int T;
-//     std::cin >> T;
-//     while (T--) {
-//         std::string word, pattern;
-//         std::cin >> word >> pattern;
-//         std::cout << dp_regex(word, pattern) << "\n";
-//     }
-//     return 0;
-// }

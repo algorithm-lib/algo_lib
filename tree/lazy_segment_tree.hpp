@@ -3,7 +3,8 @@
     Author: Garzzza7
     Source: the Internet
     Description: range queries, range/point updates, lazy propagation , different operations for
-    queries and updates Status: Tested on: https://judge.yosupo.jp/problem/range_add_range_min
+    queries and updates
+    Status: Tested on: https://judge.yosupo.jp/problem/range_add_range_min
     Complexity:
     Remarks: queries are of type [l, r) , can take up to O( 8n ) memory
 */

@@ -1,6 +1,6 @@
 /*
     Algorithm: Manacher
-    Author: Jan , Garzzza7
+    Author: manacher by Jan , rest by Garzzza7
     Source:
     Description:
     Status: Manacher tested on: https://judge.yosupo.jp/problem/enumerate_palindromes
