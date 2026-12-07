@@ -85,6 +85,6 @@ __pycache__/
 .venv
 
 # editor-specific
-tags
-TAGS
+tags*
+TAGS*
 .kateproject.build
