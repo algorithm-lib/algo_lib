@@ -30,6 +30,12 @@ add_test(NAME Bst COMMAND bst)
 # Cartesian Tree
 add_executable(cartesian_tree cartesian_tree.cpp)
 add_test(NAME Cartesian_Tree COMMAND cartesian_tree)
+# Lazy Segment Tree
+add_executable(lazy_segment_tree lazy_segment_tree.cpp)
+add_test(NAME Lazy_Segment_Tree COMMAND lazy_segment_tree)
+# Segment Tree
+add_executable(segment_tree segment_tree.cpp)
+add_test(NAME Segment_Tree COMMAND segment_tree)
 
 #[===[
 
@@ -67,6 +73,9 @@ add_test(NAME Binomial_Coefficient COMMAND binomial_coefficient)
 # Chinese Remainder Theorem
 add_executable(crt crt.cpp)
 add_test(NAME CRT COMMAND crt)
+# De Bruijn
+add_executable(de_bruijn de_bruijn.cpp)
+add_test(NAME De_Bruijn COMMAND de_bruijn)
 
 #[===[
 
@@ -94,10 +103,10 @@ add_executable(kruscal kruscal.cpp)
 add_test(NAME Kruscal COMMAND kruscal)
 # DFS
 add_executable(dfs dfs.cpp)
-add_test(NAME Dfs COMMAND dfs)
+add_test(NAME DFS COMMAND dfs)
 # BFS
 add_executable(bfs bfs.cpp)
-add_test(NAME Bfs COMMAND bfs)
+add_test(NAME BFS COMMAND bfs)
 # Bellman-Ford
 add_executable(bellman_ford bellman_ford.cpp)
 add_test(NAME Bellman_Ford COMMAND bellman_ford)
@@ -110,6 +119,12 @@ add_test(NAME Desopo_Pape COMMAND desopo_pape)
 # DAG SSSP
 add_executable(dag_shortest_path dag_shortest_path.cpp)
 add_test(NAME DAG_SSSP COMMAND dag_shortest_path)
+# Kosaraju
+add_executable(kosaraju kosaraju.cpp)
+add_test(NAME Kosaraju COMMAND kosaraju)
+# Cacti
+add_executable(cacti cacti.cpp)
+add_test(NAME Cacti COMMAND cacti)
 
 #[===[
 
@@ -141,6 +156,12 @@ add_test(NAME Expression COMMAND expression)
 # DP Regex
 add_executable(dp_regex dp_regex.cpp)
 add_test(NAME DP_Regex COMMAND dp_regex)
+# Rabin-Karp
+add_executable(rabin_karp rabin_karp.cpp)
+add_test(NAME Rabin_Karp COMMAND rabin_karp)
+# Rolling hash
+add_executable(rolling_hash rolling_hash.cpp)
+add_test(NAME Rolling_Hash COMMAND rolling_hash)
 
 #[===[
 
@@ -170,6 +191,9 @@ add_test(NAME Bitonic_Sort COMMAND bitonic_sort)
 # Counting sort
 add_executable(counting_sort counting_sort.cpp)
 add_test(NAME Counting_Sort COMMAND counting_sort)
+# Quick sort
+add_executable(quick_sort quick_sort.cpp)
+add_test(NAME Quick_Sort COMMAND quick_sort)
 
 #[===[
 
@@ -177,9 +201,6 @@ Tree
 
 ]===] #
 
-# Lazy Segment Tree
-add_executable(lazy_segment_tree lazy_segment_tree.cpp)
-add_test(NAME Lazy_Segment_Tree COMMAND lazy_segment_tree)
 # Diamater of a tree
 add_executable(diameter diameter.cpp)
 add_test(NAME Tree_Diameter COMMAND diameter)
@@ -189,3 +210,19 @@ add_test(NAME Tree_Center COMMAND center)
 # LCA
 add_executable(lca lca.cpp)
 add_test(NAME LCA COMMAND lca)
+# Euler Tour
+add_executable(euler_tour euler_tour.cpp)
+add_test(NAME euler_tour COMMAND euler_tour)
+
+#[===[
+
+Misc
+
+]===] #
+
+# MEX
+add_executable(mex mex.cpp)
+add_test(NAME MEX COMMAND mex)
+# Floodfill
+add_executable(flood_fill flood_fill.cpp)
+add_test(NAME Flood_Fill COMMAND flood_fill)

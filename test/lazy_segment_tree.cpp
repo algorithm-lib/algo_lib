@@ -1,4 +1,4 @@
-#include "../tree/lazy_segment_tree.hpp"
+#include "../data_structure/lazy_segment_tree.hpp"
 
 #include <cassert>
 
