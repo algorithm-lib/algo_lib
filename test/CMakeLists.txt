@@ -1,0 +1,191 @@
+cmake_minimum_required(VERSION 3.14)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+#[===[
+
+Linear Algebra
+
+]===] #
+
+# Matrix
+add_executable(matrix matrix.cpp)
+add_test(NAME Matrix COMMAND matrix)
+
+#[===[
+
+Data Structure
+
+]===] #
+
+# Sparse Table
+add_executable(sparse_table sparse_table.cpp)
+add_test(NAME Sparse_Table COMMAND sparse_table)
+# Monotonic Queue
+add_executable(monotonic_queue monotonic_queue.cpp)
+add_test(NAME Monotonic_Queue COMMAND monotonic_queue)
+# BST
+add_executable(bst bst.cpp)
+add_test(NAME Bst COMMAND bst)
+# Cartesian Tree
+add_executable(cartesian_tree cartesian_tree.cpp)
+add_test(NAME Cartesian_Tree COMMAND cartesian_tree)
+
+#[===[
+
+Number Theory
+
+]===] #
+
+# Pollard's Rho
+add_executable(pollard_rho pollard_rho.cpp)
+add_test(NAME Pollard_Rho COMMAND pollard_rho)
+# Miller-Rabin
+add_executable(miller_rabin miller_rabin.cpp)
+add_test(NAME Miller_Rabin COMMAND miller_rabin)
+# Baby Step Giant Step
+add_executable(baby_step_giant_step baby_step_giant_step.cpp)
+add_test(NAME Baby_Step_Giant_Step COMMAND baby_step_giant_step)
+# Karatsuba
+add_executable(karatsuba karatsuba.cpp)
+add_test(NAME Karatsuba COMMAND karatsuba)
+# FFT Multiplication
+add_executable(fft_multiplication fft_multiplication.cpp)
+add_test(NAME FFT_Multiplication COMMAND fft_multiplication)
+# Long Multiplication
+add_executable(long_multiplication long_multiplication.cpp)
+add_test(NAME Long_Multiplication COMMAND long_multiplication)
+# Binary Exponentiation
+add_executable(binary_exponentiation binary_exponentiation.cpp)
+add_test(NAME Binary_Exponentiation COMMAND binary_exponentiation)
+# Trial Division
+add_executable(trial_division trial_division.cpp)
+add_test(NAME Trial_Division COMMAND trial_division)
+# Binomial Coefficient
+add_executable(binomial_coefficient binomial_coefficient.cpp)
+add_test(NAME Binomial_Coefficient COMMAND binomial_coefficient)
+# Chinese Remainder Theorem
+add_executable(crt crt.cpp)
+add_test(NAME CRT COMMAND crt)
+
+#[===[
+
+Graph
+
+]===] #
+
+# DSU by rank
+add_executable(dsu_rank union_find_by_rank.cpp)
+add_test(NAME DSU_Rank COMMAND dsu_rank)
+# DSU by size
+add_executable(dsu_size union_find_by_size.cpp)
+add_test(NAME DSU_Size COMMAND dsu_size)
+# Kahn
+add_executable(kahn kahn.cpp)
+add_test(NAME Kahn COMMAND kahn)
+# Topological sort
+add_executable(topological_sort topological_sort.cpp)
+add_test(NAME Topological_sort COMMAND topological_sort)
+# Dijkstra
+add_executable(dijkstra dijkstra.cpp)
+add_test(NAME Dijkstra COMMAND dijkstra)
+# Kruscal
+add_executable(kruscal kruscal.cpp)
+add_test(NAME Kruscal COMMAND kruscal)
+# DFS
+add_executable(dfs dfs.cpp)
+add_test(NAME Dfs COMMAND dfs)
+# BFS
+add_executable(bfs bfs.cpp)
+add_test(NAME Bfs COMMAND bfs)
+# Bellman-Ford
+add_executable(bellman_ford bellman_ford.cpp)
+add_test(NAME Bellman_Ford COMMAND bellman_ford)
+# Binary Lifting
+add_executable(binary_lifting binary_lifting.cpp)
+add_test(NAME Binary_Lifting COMMAND binary_lifting)
+# Desopo-Pape
+add_executable(desopo_pape desopo_pape.cpp)
+add_test(NAME Desopo_Pape COMMAND desopo_pape)
+# DAG SSSP
+add_executable(dag_shortest_path dag_shortest_path.cpp)
+add_test(NAME DAG_SSSP COMMAND dag_shortest_path)
+
+#[===[
+
+String
+
+]===] #
+
+# Manacher
+add_executable(manacher manacher.cpp)
+add_test(NAME Manacher COMMAND manacher)
+# Z Function
+add_executable(z_function z_function.cpp)
+add_test(NAME Z_Function COMMAND z_function)
+# Aho Corasick
+add_executable(aho_corasick aho_corasick.cpp)
+add_test(NAME Aho_Corasick COMMAND aho_corasick)
+# Trie / Prefix Tree
+add_executable(trie trie.cpp)
+add_test(NAME Trie COMMAND trie)
+# Boyer-Moore
+add_executable(boyer_moore boyer_moore.cpp)
+add_test(NAME Boyer_Moore COMMAND boyer_moore)
+# Levenstein Distance
+add_executable(levenstein_distance levenstein_distance.cpp)
+add_test(NAME Levenstein_Distance COMMAND levenstein_distance)
+# Expression Parsing
+add_executable(expression expression.cpp)
+add_test(NAME Expression COMMAND expression)
+# DP Regex
+add_executable(dp_regex dp_regex.cpp)
+add_test(NAME DP_Regex COMMAND dp_regex)
+
+#[===[
+
+Geometry
+
+]===] #
+
+# Monotone Chain
+add_executable(monotone_chain monotone_chain.cpp)
+add_test(NAME Monotone_Chain COMMAND monotone_chain)
+# Circle
+add_executable(circle circle.cpp)
+add_test(NAME Circle COMMAND circle)
+
+#[===[
+
+Sorting
+
+]===] #
+
+# Mergesort
+add_executable(merge_sort merge_sort.cpp)
+add_test(NAME Mergesort COMMAND merge_sort)
+# Bitonic sort
+add_executable(bitonic_sort bitonic_sort.cpp)
+add_test(NAME Bitonic_Sort COMMAND bitonic_sort)
+# Counting sort
+add_executable(counting_sort counting_sort.cpp)
+add_test(NAME Counting_Sort COMMAND counting_sort)
+
+#[===[
+
+Tree
+
+]===] #
+
+# Lazy Segment Tree
+add_executable(lazy_segment_tree lazy_segment_tree.cpp)
+add_test(NAME Lazy_Segment_Tree COMMAND lazy_segment_tree)
+# Diamater of a tree
+add_executable(diameter diameter.cpp)
+add_test(NAME Tree_Diameter COMMAND diameter)
+# Center of a tree
+add_executable(center center.cpp)
+add_test(NAME Tree_Center COMMAND center)
+# LCA
+add_executable(lca lca.cpp)
+add_test(NAME LCA COMMAND lca)
