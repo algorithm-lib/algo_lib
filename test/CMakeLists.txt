@@ -238,3 +238,12 @@ add_test(NAME Fast_Prefix_XOR COMMAND fast_prefix_xor)
 # Median of medians
 add_executable(median_of_medians median_of_medians.cpp)
 add_test(NAME Median_of_medians COMMAND median_of_medians)
+# Parity of permutation
+add_executable(parity_of_permutation parity_of_permutation.cpp)
+add_test(NAME Parity_of_Permutation COMMAND parity_of_permutation)
+# Derangement
+add_executable(derangement derangement.cpp)
+add_test(NAME Derangement COMMAND derangement)
+# Huffman coding
+add_executable(huffman huffman_coding.cpp)
+add_test(NAME Huffman_Coding COMMAND huffman)
