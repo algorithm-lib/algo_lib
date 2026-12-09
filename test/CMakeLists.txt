@@ -36,6 +36,9 @@ add_test(NAME Lazy_Segment_Tree COMMAND lazy_segment_tree)
 # Segment Tree
 add_executable(segment_tree segment_tree.cpp)
 add_test(NAME Segment_Tree COMMAND segment_tree)
+# Inclusion-Exclusion 2D
+add_executable(ie2d ie2d.cpp)
+add_test(NAME Inclusion-Exclusion2D COMMAND ie2d)
 
 #[===[
 
@@ -162,6 +165,9 @@ add_test(NAME Rabin_Karp COMMAND rabin_karp)
 # Rolling hash
 add_executable(rolling_hash rolling_hash.cpp)
 add_test(NAME Rolling_Hash COMMAND rolling_hash)
+# LCS
+add_executable(lcs lcs.cpp)
+add_test(NAME LCS COMMAND lcs)
 
 #[===[
 
@@ -226,3 +232,9 @@ add_test(NAME MEX COMMAND mex)
 # Floodfill
 add_executable(flood_fill flood_fill.cpp)
 add_test(NAME Flood_Fill COMMAND flood_fill)
+# Fast Prefix XOR
+add_executable(fast_prefix_xor fast_prefix_xor.cpp)
+add_test(NAME Fast_Prefix_XOR COMMAND fast_prefix_xor)
+# Median of medians
+add_executable(median_of_medians median_of_medians.cpp)
+add_test(NAME Median_of_medians COMMAND median_of_medians)

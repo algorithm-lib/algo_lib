@@ -5,7 +5,8 @@
     Description: efficiently find a pattern in a text
     Status: Untested
     Complexity:
-    Remarks:
+    Remarks: this code only has the bad-character heuristic , it could be enhaced by for example the
+    good suffix heuristic
 */
 #include <array>
 #include <string>
