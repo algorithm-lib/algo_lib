@@ -17,20 +17,18 @@ template <typename T = long int, T total_chars = 256, bool case_insensitive = fa
 bool boyer_moore_find(const string &s1, const string &s2) {
     T n = s1.size(), m = s2.size();
     array<T, total_chars> bad_char{};
-    [&](void) -> void {
-        for (auto &&v : bad_char) {
-            v = -1;
+    for (auto &&v : bad_char) {
+        v = -1;
+    }
+    if constexpr (case_insensitive) {
+        for (size_t i = 0; i < m; i++) {
+            bad_char[tolower((s2[i]))] = i;
         }
-        if constexpr (case_insensitive) {
-            for (size_t i = 0; i < m; i++) {
-                bad_char[tolower((s2[i]))] = i;
-            }
-        } else {
-            for (size_t i = 0; i < m; i++) {
-                bad_char[(s2[i])] = i;
-            }
+    } else {
+        for (size_t i = 0; i < m; i++) {
+            bad_char[(s2[i])] = i;
         }
-    }();
+    }
     T i = 0;
     while (i <= (n - m)) {
         T j = m - 1;
@@ -61,20 +59,18 @@ vector<T> boyer_moore_get_shifts(const string &s1, const string &s2) {
     T n = s1.size(), m = s2.size();
     array<T, total_chars> bad_char{};
     vector<T> res;
-    [&](void) -> void {
-        for (auto &&v : bad_char) {
-            v = -1;
+    for (auto &&v : bad_char) {
+        v = -1;
+    }
+    if constexpr (case_insensitive) {
+        for (size_t i = 0; i < m; i++) {
+            bad_char[tolower((s2[i]))] = i;
         }
-        if constexpr (case_insensitive) {
-            for (size_t i = 0; i < m; i++) {
-                bad_char[tolower((s2[i]))] = i;
-            }
-        } else {
-            for (size_t i = 0; i < m; i++) {
-                bad_char[(s2[i])] = i;
-            }
+    } else {
+        for (size_t i = 0; i < m; i++) {
+            bad_char[(s2[i])] = i;
         }
-    }();
+    }
     T i = 0;
     while (i <= (n - m)) {
         T j = m - 1;
