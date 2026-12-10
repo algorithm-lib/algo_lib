@@ -13,8 +13,9 @@ using namespace std;
 
 template <typename T, typename OP, T NEUTRAL>
 struct ram_seg_tree {
-    ram_seg_tree(const size_t &n) {
-        size_t log = 1;
+    using st = size_t;
+    ram_seg_tree(const st &n) {
+        st log = 1;
         while (log < n) {
             log <<= 1;
         }
@@ -23,31 +24,37 @@ struct ram_seg_tree {
     }
 
     ram_seg_tree(const vector<T> &vec) {
+        st log = 1;
+        while (log < vec.size()) {
+            log <<= 1;
+        }
+        _size = log;
+        _vec.assign(2 * _size, NEUTRAL);
         this->build(vec);
     }
 
    private:
-    size_t _size{0};
+    st _size{0};
     vector<T> _vec;
     static constexpr OP _op{};
 
-    void _build(const vector<T> &arr, const size_t &x, const size_t &lx, const size_t &rx) {
+    void _build(const vector<T> &vec, const st &x, const st &lx, const st &rx) {
         if (rx - lx == 1) {
-            if (lx < arr.size()) { _vec[x] = arr[lx]; }
+            if (lx < vec.size()) { _vec[x] = vec[lx]; }
             return;
         }
-        size_t mid = (rx - lx) / 2 + lx;
-        _build(arr, 2 * x + 1, lx, mid);
-        _build(arr, 2 * x + 2, mid, rx);
+        st mid = (rx - lx) / 2 + lx;
+        _build(vec, 2 * x + 1, lx, mid);
+        _build(vec, 2 * x + 2, mid, rx);
         _vec[x] = _op(_vec[2 * x + 1], _vec[2 * x + 2]);
     }
 
-    void _set(const size_t &i, const T &v, const size_t &x, const size_t &lx, const size_t &rx) {
+    void _set(const st &i, const T &v, const st &x, const st &lx, const st &rx) {
         if (rx - lx == 1) {
             _vec[x] = v;
             return;
         }
-        size_t mid = (rx - lx) / 2 + lx;
+        st mid = (rx - lx) / 2 + lx;
         if (i < mid) {
             _set(i, v, 2 * x + 1, lx, mid);
         } else {
@@ -56,27 +63,26 @@ struct ram_seg_tree {
         _vec[x] = _op(_vec[2 * x + 1], _vec[2 * x + 2]);
     }
 
-    T _query(const size_t &l, const size_t &r, const size_t &x, const size_t &lx,
-             const size_t &rx) {
+    T _query(const st &l, const st &r, const st &x, const st &lx, const st &rx) {
         if (lx >= r or l >= rx) { return NEUTRAL; }
         if (lx >= l and rx <= r) { return _vec[x]; }
-        size_t mid = (rx - lx) / 2 + lx;
+        st mid = (rx - lx) / 2 + lx;
         T p1 = _query(l, r, 2 * x + 1, lx, mid);
         T s2 = _query(l, r, 2 * x + 2, mid, rx);
         return _op(p1, s2);
     }
 
    public:
-    void build(const vector<T> &arr) {
-        _build(arr, 0, 0, _size);
+    void build(const vector<T> &vec) {
+        _build(vec, 0, 0, _size);
     }
-    void set(const size_t &i, const T &v) {
+    void set(const st &i, const T &v) {
         _set(i, v, 0, 0, _size);
     }
-    T query(const size_t &l, const size_t &r) {
+    T query(const st &l, const st &r) {
         return _query(l, r, 0, 0, _size);
     }
-    const size_t &size(void) {
+    const st &size(void) {
         return _size;
     }
     const vector<T> &vec(void) {

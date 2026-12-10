@@ -24,15 +24,15 @@ struct ram_lazy_seg_tree {
         _vec.assign(2 * _size, NEUTRAL1);
         _lazy.assign(2 * _size, NEUTRAL2);
     }
-    ram_lazy_seg_tree(const vector<T> &arr) {
+    ram_lazy_seg_tree(const vector<T> &vec) {
         st log = 1;
-        while (log < arr.size()) {
+        while (log < vec.size()) {
             log <<= 1;
         }
         _size = log;
         _vec.assign(2 * _size, NEUTRAL1);
         _lazy.assign(2 * _size, NEUTRAL2);
-        this->build(arr);
+        this->build(vec);
     }
 
    private:
@@ -41,14 +41,14 @@ struct ram_lazy_seg_tree {
     static constexpr OP1 _op1{};
     static constexpr OP2 _op2{};
 
-    void _build(const vector<T> &arr, const st &x, const st &lx, const st &rx) {
+    void _build(const vector<T> &vec, const st &x, const st &lx, const st &rx) {
         if (rx - lx == 1) {
-            if (lx < arr.size()) { _vec[x] = arr[lx]; }
+            if (lx < vec.size()) { _vec[x] = vec[lx]; }
             return;
         }
         st mid{(rx - lx) / 2 + lx};
-        _build(arr, 2 * x + 1, lx, mid);
-        _build(arr, 2 * x + 2, mid, rx);
+        _build(vec, 2 * x + 1, lx, mid);
+        _build(vec, 2 * x + 2, mid, rx);
         _vec[x] = _op1(_vec[2 * x + 1], _vec[2 * x + 2]);
     }
 
@@ -104,8 +104,8 @@ struct ram_lazy_seg_tree {
     }
 
    public:
-    void build(const vector<T> &arr) {
-        _build(arr, 0, 0, _size);
+    void build(const vector<T> &vec) {
+        _build(vec, 0, 0, _size);
     }
 
     void set(const st &i, const T &v) {
