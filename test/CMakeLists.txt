@@ -26,7 +26,7 @@ add_executable(monotonic_queue monotonic_queue.cpp)
 add_test(NAME Monotonic_Queue COMMAND monotonic_queue)
 # BST
 add_executable(bst bst.cpp)
-add_test(NAME Bst COMMAND bst)
+add_test(NAME BST COMMAND bst)
 # Cartesian Tree
 add_executable(cartesian_tree cartesian_tree.cpp)
 add_test(NAME Cartesian_Tree COMMAND cartesian_tree)

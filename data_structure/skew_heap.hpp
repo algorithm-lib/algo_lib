@@ -1,5 +1,5 @@
 /*
-    Algorithm: Skew Heap / Mergable Leftinst heap variant
+    Algorithm: Skew Heap / Mergable Leftist heap variant
     Author: Garzzza7
     Source: wikipedia
     Description: mergable heap
@@ -78,5 +78,7 @@ struct skew_heap_t {
         return res;
     }
 };
-constexpr auto op = [](const auto &l, const auto &r) -> auto { return l < r; };
-using min_skew_heap = skew_heap_t<long long, decltype(op), true>;
+constexpr auto min_op = [](const auto &l, const auto &r) -> auto { return l < r; };
+constexpr auto max_op = [](const auto &l, const auto &r) -> auto { return l > r; };
+using min_skew_heap = skew_heap_t<long long, decltype(min_op), true>;
+using max_skew_heap = skew_heap_t<long long, decltype(max_op), true>;
