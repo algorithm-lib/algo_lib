@@ -6,7 +6,7 @@
     queries and updates
     Status: Tested on: https://judge.yosupo.jp/problem/range_add_range_min
     Complexity:
-    Remarks: queries are of type [l, r) , can take up to O( 8n ) memory
+    Remarks: queries are of type [l, r) , can take up to O(8n) memory
 */
 #include <algorithm>
 #include <vector>

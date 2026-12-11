@@ -5,7 +5,7 @@
     Description:
     Status: Tested on: https://judge.yosupo.jp/problem/minimum_spanning_tree
     Complexity:
-    Remarks: parents and ranks are reset to default at each calculation of MST to prevent mixed
+    Remarks: parents and ranks are reset to default at each calculation of MST to prevent mixing
     results after multiple calls
 */
 #include <algorithm>

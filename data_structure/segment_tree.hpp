@@ -7,7 +7,6 @@
     Complexity:
     Remarks: worst case O(4n) memory
 */
-#include <iostream>
 #include <vector>
 using namespace std;
 

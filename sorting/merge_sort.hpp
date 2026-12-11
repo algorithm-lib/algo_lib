@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source: Cormen
     Description:
-    Status: somehow tested
+    Status: Tested
     Complexity:
     Remarks:
 */

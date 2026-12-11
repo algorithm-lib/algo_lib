@@ -1,5 +1,5 @@
 /*
-    Algorithm: dp regex / wildcard
+    Algorithm: DP regex / wildcard
     Author: Garzzza7
     Source: the Internet
     Description:

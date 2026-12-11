@@ -3,7 +3,7 @@
     Author: Garzzza7
     Source: common knowledge
     Description:
-    Status: I used it a few times mostly for matrix exponentiation, untested
+    Status: I used it a few times mostly for matrix exponentiation and personal calculations
     Complexity:
     Remarks: This is not the most optimzed version , for a better (and more compilated version) got
     to optimzed_matrix.hpp

@@ -19,8 +19,8 @@ bool bellman_ford(T start, vector<tuple<T, T, T>> &edges, vector<T> &dist, vecto
         v = INF;
     }
     dist[start] = 0;
-    for (size_t i = 0; i < dist.size(); i++) {
-        bool done = false;
+    for (size_t _ = 0; _ < dist.size(); _++) {
+        bool improved = false;
         for (const auto &edge : edges) {
             const auto &a = get<0>(edge);
             const auto &b = get<1>(edge);
@@ -28,25 +28,20 @@ bool bellman_ford(T start, vector<tuple<T, T, T>> &edges, vector<T> &dist, vecto
             if (dist[a] < INF) {
                 if (dist[b] > dist[a] + w) {
                     dist[b] = dist[a] + w;
-                    done = true;
+                    improved = true;
                     path[b] = a;
                 }
             }
         }
-        if (not done) { return false; }
+        if (not improved) { return false; }
     }
 
-    bool neg_cycle = false;
     for (const auto &edge : edges) {
         const auto &a = get<0>(edge);
         const auto &b = get<1>(edge);
         const auto &w = get<2>(edge);
-        if ((dist[a] + w) < dist[b]) {
-            neg_cycle = true;
-            break;
-        }
+        if ((dist[a] + w) < dist[b]) return true;
     }
-    if (neg_cycle) { return true; }
     return false;
 }
 

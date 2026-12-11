@@ -5,7 +5,8 @@
     Description:
     Status: Untested by seems fine
     Complexity:
-    Remarks: Fucntion work ONLY on valid expressions , add a way to validate an expression
+    Remarks: These functions onley work on valid expressions ,
+    TODO: add a way to validate an expression
 */
 #include <stack>
 #include <string>

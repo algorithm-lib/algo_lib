@@ -7,7 +7,6 @@
     Complexity:
     Remarks:
 */
-
 template <typename T = unsigned long long>
 bool miller_rabin(const T &n) {
     if (n < 2 or n % 6 % 4 != 1) { return (n | 1) == 3; }

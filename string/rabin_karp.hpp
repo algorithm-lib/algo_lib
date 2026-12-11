@@ -5,7 +5,7 @@
     Description: Check if the pattern string is a substring of the text string using rolling hash
     and return the indexes where the pattern begins in the text
     Status: Used here https://cses.fi/problemset/task/1753/
-    Complexity: O(n)
+    Complexity: O(nm)
     Remarks:
 */
 #include <string>
