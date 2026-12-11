@@ -39,6 +39,9 @@ add_test(NAME Segment_Tree COMMAND segment_tree)
 # Inclusion-Exclusion 2D
 add_executable(ie2d ie2d.cpp)
 add_test(NAME Inclusion-Exclusion2D COMMAND ie2d)
+# Skew Heap
+add_executable(skew_heap skew_heap.cpp)
+add_test(NAME Skew_Heap COMMAND skew_heap)
 
 #[===[
 
