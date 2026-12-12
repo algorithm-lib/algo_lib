@@ -22,6 +22,7 @@ struct skew_heap_t {
     };
     using node = _node_t;
     static constexpr OP _op{};
+    size_t _size{0};
 
     node *_merge(node *a, node *b) {
         if (a == nullptr) return b;
@@ -36,22 +37,23 @@ struct skew_heap_t {
     node *root{nullptr};
     skew_heap_t(void) = default;
     ~skew_heap_t(void) {
-        if constexpr (run_destructor) {
-            if (root == nullptr) return;
-            auto post_order = [&](const auto &self, node *curr) -> void {
-                if (curr->l) self(self, curr->l);
-                if (curr->r) self(self, curr->r);
-                delete curr;
-            };
-            post_order(post_order, root);
-        }
+        if constexpr (run_destructor) { this->clear(); }
     }
-
+    void clear(void) {
+        if (root == nullptr) return;
+        auto post_order = [&](const auto &self, node *curr) -> void {
+            if (curr->l) self(self, curr->l);
+            if (curr->r) self(self, curr->r);
+            delete curr;
+        };
+        post_order(post_order, root);
+    }
     bool empty(void) {
         return root == nullptr;
     }
     void insert(T v) {
         root = _merge(root, new node(v));
+        _size++;
     }
     T top(void) {
         if (root == nullptr) {
@@ -65,6 +67,7 @@ struct skew_heap_t {
         node *tmp = root;
         root = _merge(root->l, root->r);
         delete tmp;
+        _size--;
     }
     void merge(skew_heap_t &s) {
         if (s.empty()) return;
@@ -76,6 +79,9 @@ struct skew_heap_t {
         res.merge(s1);
         res.merge(s2);
         return res;
+    }
+    size_t &size(void) {
+        return _size;
     }
 };
 constexpr auto min_op = [](const auto &l, const auto &r) -> auto { return l < r; };
