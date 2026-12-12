@@ -42,6 +42,9 @@ add_test(NAME Inclusion-Exclusion2D COMMAND ie2d)
 # Skew Heap
 add_executable(skew_heap skew_heap.cpp)
 add_test(NAME Skew_Heap COMMAND skew_heap)
+# Disjoint Sparse Table
+add_executable(disjoint_sparse_table disjoint_sparse_table.cpp)
+add_test(NAME Disjoint_Sparse_Table COMMAND disjoint_sparse_table)
 
 #[===[
 
@@ -82,6 +85,9 @@ add_test(NAME CRT COMMAND crt)
 # De Bruijn
 add_executable(de_bruijn de_bruijn.cpp)
 add_test(NAME De_Bruijn COMMAND de_bruijn)
+# Euclid
+add_executable(euclid euclid.cpp)
+add_test(NAME Euclid COMMAND euclid)
 
 #[===[
 
@@ -131,6 +137,18 @@ add_test(NAME Kosaraju COMMAND kosaraju)
 # Cacti
 add_executable(cacti cacti.cpp)
 add_test(NAME Cacti COMMAND cacti)
+# Edmonds Karp
+add_executable(edmonds_karp edmonds_karp.cpp)
+add_test(NAME Edmonds_Karp COMMAND edmonds_karp)
+# Find cycles in a directed graph
+add_executable(find_cycle_directed find_cycle_directed.cpp)
+add_test(NAME Finc_Cycle_Directed COMMAND find_cycle_directed)
+# Find cycles in an undirected graph
+add_executable(find_cycle_undirected find_cycle_undirected.cpp)
+add_test(NAME Finc_Cycle_Undirected COMMAND find_cycle_undirected)
+# Floyd-Warshall
+add_executable(floyd_warshall floyd_warshall.cpp)
+add_test(NAME Floyd_Warshall COMMAND floyd_warshall)
 
 #[===[
 
@@ -250,3 +268,9 @@ add_test(NAME Derangement COMMAND derangement)
 # Huffman coding
 add_executable(huffman huffman_coding.cpp)
 add_test(NAME Huffman_Coding COMMAND huffman)
+# Binary Search
+add_executable(binary_search binary_search.cpp)
+add_test(NAME Binary_Search COMMAND binary_search)
+# Fisher-Yates
+add_executable(fisher_yates fisher_yates.cpp)
+add_test(NAME Fisher_Yates COMMAND fisher_yates)

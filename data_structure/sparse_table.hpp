@@ -20,14 +20,14 @@ struct sparse_table {
     vector<unsigned long long> _precalc_log;
 
    public:
-    sparse_table(const vector<T> &init)
-        : _size(init.size()) {
+    sparse_table(const vector<T> &vec)
+        : _size(vec.size()) {
         while (1ULL << _LOG < _size) {
             _LOG++;
         }
         _LOG++;
         _vec = vector(_LOG, vector(_size, NEUTRAL));
-        _vec[0] = init;
+        _vec[0] = vec;
         _precalc_log = vector(1 << _LOG, 0ULL);
         for (size_t i = 1; i <= _LOG; i++) {
             for (size_t j = 0; j + (1 << i) <= _size; j++) {
