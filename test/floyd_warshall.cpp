@@ -1,7 +1,6 @@
 #include "../graph/floyd_warshall.hpp"
 
 #include <cassert>
-#include <iostream>
 
 int main(void) {
     // test 1
