@@ -88,6 +88,12 @@ add_test(NAME De_Bruijn COMMAND de_bruijn)
 # Euclid
 add_executable(euclid euclid.cpp)
 add_test(NAME Euclid COMMAND euclid)
+# Sieve of Eratosthenes
+add_executable(sieve_of_eratosthenes sieve_of_eratosthenes.cpp)
+add_test(NAME Sieve_Of_Eratosthenes COMMAND sieve_of_eratosthenes)
+# Segmented Sieve
+add_executable(segmented_sieve segmented_sieve.cpp)
+add_test(NAME Segmented_Sieve COMMAND segmented_sieve)
 
 #[===[
 
@@ -274,3 +280,6 @@ add_test(NAME Binary_Search COMMAND binary_search)
 # Fisher-Yates
 add_executable(fisher_yates fisher_yates.cpp)
 add_test(NAME Fisher_Yates COMMAND fisher_yates)
+# Sattoro
+add_executable(sattoro_shuffle sattoro_shuffle.cpp)
+add_test(NAME Sattoro_Shuffle COMMAND sattoro_shuffle)
