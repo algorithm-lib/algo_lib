@@ -18,18 +18,18 @@ using namespace std;
 
 struct huffman {
    private:
-    struct _node_type {
+    struct _node_t {
         int num;
         char c;
-        _node_type *left, *right, *p;
-        _node_type(int num)
+        _node_t *left, *right, *p;
+        _node_t(int num)
             : num(num),
               c(' '),
               left(nullptr),
               right(nullptr),
               p(nullptr) {
         }
-        _node_type(char c, int num)
+        _node_t(char c, int num)
             : num(num),
               c(c),
               left(nullptr),
@@ -37,7 +37,7 @@ struct huffman {
               p(nullptr) {
         }
     };
-    using node = _node_type;
+    using node = _node_t;
     constexpr static auto cmp = [](node *a, node *b) { return a->num > b->num; };
     using pq = priority_queue<node *, vector<node *>, decltype(cmp)>;
 

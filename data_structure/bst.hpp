@@ -16,43 +16,43 @@ template <typename T, typename OP, bool allow_duplicates = true, bool run_destru
 struct binary_search_tree {
    private:
     template <typename TT = T>
-    struct _node_type {
+    struct _node_t {
         TT val;
-        _node_type<TT> *l{nullptr}, *r{nullptr}, *p{nullptr};
-        _node_type(const _node_type &) = delete;
-        _node_type(_node_type &&) = delete;
-        _node_type &operator=(const _node_type &) = delete;
-        _node_type &operator=(_node_type &&) = delete;
-        _node_type(const TT &v)
+        _node_t<TT> *l{nullptr}, *r{nullptr}, *p{nullptr};
+        _node_t(const _node_t &) = delete;
+        _node_t(_node_t &&) = delete;
+        _node_t &operator=(const _node_t &) = delete;
+        _node_t &operator=(_node_t &&) = delete;
+        _node_t(const TT &v)
             : val(v) {
         }
-        ~_node_type(void) = default;
-        bool operator<=(const _node_type<TT> &p) const {
+        ~_node_t(void) = default;
+        bool operator<=(const _node_t<TT> &p) const {
             return val <= p.val;
         }
-        bool operator<(const _node_type<TT> &p) const {
+        bool operator<(const _node_t<TT> &p) const {
             return val < p.val;
         }
-        bool operator>=(const _node_type<TT> &p) const {
+        bool operator>=(const _node_t<TT> &p) const {
             return val >= p.val;
         }
-        bool operator>(const _node_type<TT> &p) const {
+        bool operator>(const _node_t<TT> &p) const {
             return val > p.val;
         }
-        bool operator==(const _node_type<TT> &p) const {
+        bool operator==(const _node_t<TT> &p) const {
             return val == p.val;
         }
-        friend ostream &operator<<(ostream &out, const _node_type<TT> &n) {
+        friend ostream &operator<<(ostream &out, const _node_t<TT> &n) {
             return out << n.val;
         }
-        friend ostream &operator<<(ostream &out, const _node_type<TT> *n) {
+        friend ostream &operator<<(ostream &out, const _node_t<TT> *n) {
             return out << n->val;
         }
-        friend istream &operator>>(istream &in, _node_type<TT> &n) {
+        friend istream &operator>>(istream &in, _node_t<TT> &n) {
             return in >> n.val;
         }
     };
-    using node = _node_type<T>;
+    using node = _node_t<T>;
     constexpr static OP _op{};
     void _in_order(node *curr, vector<T> &vec) {
         if (curr == nullptr) return;

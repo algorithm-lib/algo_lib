@@ -15,31 +15,31 @@ template <typename T = int>
 struct simple_polygon {
    private:
     template <typename TT = T>
-    struct _point_type {
+    struct _point_t {
         T x, y;
-        _point_type(void)
+        _point_t(void)
             : x(0),
               y(0) {
         }
-        _point_type(T x, T y)
+        _point_t(T x, T y)
             : x(x),
               y(y) {
         }
-        _point_type(const pair<T, T> &p)
+        _point_t(const pair<T, T> &p)
             : x(p.first),
               y(p.second) {
         }
-        bool operator<(const _point_type &p) const {
+        bool operator<(const _point_t &p) const {
             return x < p.x or (x == p.x and y < p.y);
         }
-        bool operator>(const _point_type &p) const {
+        bool operator>(const _point_t &p) const {
             return x > p.x or (x == p.x and y > p.y);
         }
-        bool operator==(const _point_type &p) const {
+        bool operator==(const _point_t &p) const {
             return x == p.x and y == p.y;
         }
     };
-    using point = _point_type<T>;
+    using point = _point_t<T>;
     vector<point> _points;
     int _check(const point &curr, const point &l, const point &r) {
         return (l.x - curr.x) * (r.y - curr.y) - (l.y - curr.y) * (r.x - curr.x);

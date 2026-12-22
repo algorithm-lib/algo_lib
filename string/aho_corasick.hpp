@@ -16,16 +16,16 @@ using namespace std;
 template <int ALPHA_SIZE = 26, int BASE = 97>
 struct aho_corasick {
    private:
-    struct _node_type {
+    struct _node_t {
         vector<int> next, accepting;
         bool is_accepting{false};
         int suffix_link{-1}, output_link{-1}, chr{}, cnt_links{0}, parent{0};
-        _node_type(const int &c)
+        _node_t(const int &c)
             : chr(c) {
             next.assign(ALPHA_SIZE, -1);
         }
     };
-    using node = _node_type;
+    using node = _node_t;
 
     void _insert(const string &word, const int &word_id) {
         int node_id = 0;
