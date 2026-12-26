@@ -1,0 +1,25 @@
+# For those who want to contribute
+
+- [ ] Berlekamp-Massey
+- [ ] Blossom
+- [ ] Centroid decomposition
+- [ ] Different convolutions
+- [ ] Dinitz
+- [ ] Dominator Tree
+- [ ] Gomory-Hu Tree
+- [ ] Graph Isomorphism
+- [ ] Gray coding
+- [ ] HLD
+- [ ] Lichao Tree
+- [ ] Link-Cut Tree
+- [ ] Mucha-Sankowski
+- [ ] Other variants of segtree , beats etc
+- [ ] Planarity testing
+- [ ] Prufer coding
+- [ ] Simplex
+- [ ] Smoothsort
+- [ ] Sqrt-decomposition
+- [ ] Steiner Tree
+- [ ] Suffix Tree
+- [ ] Wavelet Matrix
+- [ ] Wavelet Tree
