@@ -11,6 +11,9 @@ Linear Algebra
 # Matrix
 add_executable(matrix matrix.cpp)
 add_test(NAME Matrix COMMAND matrix)
+# Gaussian Elimination
+add_executable(gaussian_elimination gaussian_elimination.cpp)
+add_test(NAME Gaussian_Elimination COMMAND gaussian_elimination)
 
 #[===[
 
@@ -155,6 +158,9 @@ add_test(NAME Finc_Cycle_Undirected COMMAND find_cycle_undirected)
 # Floyd-Warshall
 add_executable(floyd_warshall floyd_warshall.cpp)
 add_test(NAME Floyd_Warshall COMMAND floyd_warshall)
+# Boruvka
+add_executable(boruvka boruvka.cpp)
+add_test(NAME Boruvka COMMAND boruvka)
 
 #[===[
 
@@ -283,3 +289,9 @@ add_test(NAME Fisher_Yates COMMAND fisher_yates)
 # Sattoro
 add_executable(sattoro_shuffle sattoro_shuffle.cpp)
 add_test(NAME Sattoro_Shuffle COMMAND sattoro_shuffle)
+# Rational Number
+add_executable(rational rational.cpp)
+add_test(NAME Rational_Number COMMAND rational)
+# Hash
+add_executable(hash hash_function.cpp)
+add_test(NAME Hash_Function COMMAND hash)
