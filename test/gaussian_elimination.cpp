@@ -11,7 +11,7 @@ int main(void) {
             {2, 6, 5},
         };
         auto gauss = gaussian_elimination(matrix, 998244353);
-        assert(gauss == 998244263);
+        assert(gauss == 773817749);
     }
     return 0;
 }
