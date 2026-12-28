@@ -83,7 +83,7 @@ std::string random_string_ascii(const std::size_t &len) {
         " !\"#$%&'()*+,-./"
         "0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
     auto &&gen = random_engine();
-    static std::uniform_int_distribution<int> dist(0, 127);
+    static std::uniform_int_distribution<> dist(0, static_cast<int>(chars.size()) - 1);
     std::string res(len, '\0');
     for (auto &&c : res) {
         c = chars[dist(gen)];
@@ -96,11 +96,11 @@ T random_numeric(void) {
     static_assert(std::is_arithmetic_v<T>, "Given type is not numeric !!!");
     auto &&gen = random_engine();
     if constexpr (std::is_integral_v<T>) {
-        std::uniform_int_distribution<T> dist(std::numeric_limits<T>::min(),
+        std::uniform_int_distribution<T> dist(std::numeric_limits<T>::lowest(),
                                               std::numeric_limits<T>::max());
         return dist(gen);
     } else {
-        std::uniform_real_distribution<T> dist(std::numeric_limits<T>::min(),
+        std::uniform_real_distribution<T> dist(std::numeric_limits<T>::lowest(),
                                                std::numeric_limits<T>::max());
         return dist(gen);
     }
