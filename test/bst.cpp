@@ -2,6 +2,8 @@
 
 #include <cassert>
 
+#include "test_helpers.hpp"
+
 int main(void) {
     // TODO: add more tests
     // test 1

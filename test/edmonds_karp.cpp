@@ -4,6 +4,8 @@
 #include <cstdint>
 #include <vector>
 
+#include "test_helpers.hpp"
+
 int main(void) {
     // test 1
     // function version

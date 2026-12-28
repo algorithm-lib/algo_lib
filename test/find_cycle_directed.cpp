@@ -4,6 +4,8 @@
 #include <cassert>
 #include <vector>
 
+#include "test_helpers.hpp"
+
 // TODO: more tests
 
 int main(void) {
