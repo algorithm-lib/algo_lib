@@ -10,6 +10,7 @@
     random_tree
 */
 
+#include <algorithm>
 #include <chrono>
 #include <exception>
 #include <iostream>
@@ -96,12 +97,12 @@ T random_numeric(void) {
     static_assert(std::is_arithmetic_v<T>, "Given type is not numeric !!!");
     auto &&gen = random_engine();
     if constexpr (std::is_integral_v<T>) {
-        std::uniform_int_distribution<T> dist(std::numeric_limits<T>::lowest(),
-                                              std::numeric_limits<T>::max());
+        static std::uniform_int_distribution<T> dist(std::numeric_limits<T>::lowest(),
+                                                     std::numeric_limits<T>::max());
         return dist(gen);
     } else {
-        std::uniform_real_distribution<T> dist(std::numeric_limits<T>::lowest(),
-                                               std::numeric_limits<T>::max());
+        static std::uniform_real_distribution<T> dist(std::numeric_limits<T>::lowest(),
+                                                      std::numeric_limits<T>::max());
         return dist(gen);
     }
 }
@@ -111,10 +112,10 @@ T random_numeric_range(const T &min, const T &max) {
     static_assert(std::is_arithmetic_v<T>, "Given type is not numeric!!!");
     auto &&gen = random_engine();
     if constexpr (std::is_integral_v<T>) {
-        std::uniform_int_distribution<T> dist(min, max);
+        static std::uniform_int_distribution<T> dist(min, max);
         return dist(gen);
     } else {
-        std::uniform_real_distribution<T> dist(min, max);
+        static std::uniform_real_distribution<T> dist(min, max);
         return dist(gen);
     }
 }
