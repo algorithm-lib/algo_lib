@@ -162,6 +162,9 @@ add_test(NAME Floyd_Warshall COMMAND floyd_warshall)
 # Boruvka
 add_executable(boruvka boruvka.cpp)
 add_test(NAME Boruvka COMMAND boruvka)
+# Hopcroft-Karp
+add_executable(hopcroft_karp hopcroft_karp.cpp)
+add_test(NAME Hopcroft_Karp COMMAND hopcroft_karp)
 
 #[===[
 
