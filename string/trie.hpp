@@ -56,7 +56,7 @@ struct trie {
         _insert(word, nodes[0].cnt_links);
     }
 
-    bool search(const string &word, bool check_prefix = false) {
+    bool find(const string &word, bool check_prefix = false) {
         int node_id = 0;
         for (const auto &i : word) {
             int c = i - BASE;
@@ -79,7 +79,7 @@ struct trie {
     }
 
     bool starts_with_pref(const string &prefix) {
-        return search(prefix, true);
+        return find(prefix, true);
     }
 
     int count(void) {

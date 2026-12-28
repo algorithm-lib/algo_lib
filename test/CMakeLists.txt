@@ -1,3 +1,4 @@
+#include "test_helpers.hpp"
 cmake_minimum_required(VERSION 3.14)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -151,10 +152,10 @@ add_executable(edmonds_karp edmonds_karp.cpp)
 add_test(NAME Edmonds_Karp COMMAND edmonds_karp)
 # Find cycles in a directed graph
 add_executable(find_cycle_directed find_cycle_directed.cpp)
-add_test(NAME Finc_Cycle_Directed COMMAND find_cycle_directed)
+add_test(NAME Find_Cycle_Directed COMMAND find_cycle_directed)
 # Find cycles in an undirected graph
 add_executable(find_cycle_undirected find_cycle_undirected.cpp)
-add_test(NAME Finc_Cycle_Undirected COMMAND find_cycle_undirected)
+add_test(NAME Find_Cycle_Undirected COMMAND find_cycle_undirected)
 # Floyd-Warshall
 add_executable(floyd_warshall floyd_warshall.cpp)
 add_test(NAME Floyd_Warshall COMMAND floyd_warshall)
