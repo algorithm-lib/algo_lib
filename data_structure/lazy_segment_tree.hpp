@@ -128,6 +128,6 @@ struct ram_lazy_seg_tree {
         return _vec;
     }
 };
-constexpr auto op1 = [](const auto &l, const auto &r) { return min(l, r); };
-constexpr auto op2 = [](const auto &l, const auto &r) { return l + r; };
+constexpr auto op1 = [](const auto &l, const auto &r) -> auto { return min(l, r); };
+constexpr auto op2 = [](const auto &l, const auto &r) -> auto { return l + r; };
 using lazy_segtree = ram_lazy_seg_tree<long long, decltype(op1), decltype(op2), (1LL << 62), 0LL>;

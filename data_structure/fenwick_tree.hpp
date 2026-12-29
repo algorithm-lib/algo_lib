@@ -71,5 +71,5 @@ struct fenwick {
     }
 };
 
-constexpr auto op = [](const auto &a, const auto &b) { return a + b; };
+constexpr auto op = [](const auto &a, const auto &b) -> auto { return a + b; };
 using fen = fenwick<long long, decltype(op)>;
