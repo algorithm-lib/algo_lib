@@ -38,7 +38,7 @@ struct huffman {
         }
     };
     using node = _node_t;
-    constexpr static auto cmp = [](node *a, node *b) { return a->num > b->num; };
+    constexpr static auto cmp = [](node *a, node *b) -> bool { return a->num > b->num; };
     using pq = priority_queue<node *, vector<node *>, decltype(cmp)>;
 
    public:
