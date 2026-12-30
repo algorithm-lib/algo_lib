@@ -10,6 +10,7 @@
 */
 #include <cassert>
 #include <cstdio>
+#include <utility>
 #include <vector>
 using namespace std;
 
@@ -18,11 +19,6 @@ struct matrix {
     bool is_transposed{false};
     size_t n, m;
     vector<vector<T>> mat;
-
-    matrix(const matrix &) = default;
-    matrix(matrix &&) = default;
-    matrix &operator=(matrix &&) = default;
-    ~matrix(void) = default;
 
     matrix(const vector<vector<T>> &in)
         : n(in.size()),
@@ -35,6 +31,38 @@ struct matrix {
           m(m),
           mat(vector(n, vector<T>(m, 0))) {
     }
+
+    matrix(const matrix &mat)
+        : is_transposed(mat.is_transposed),
+          n(mat.n),
+          m(mat.m),
+          mat(mat.mat) {
+    }
+
+    matrix(matrix &&mat) noexcept
+        : is_transposed(mat.is_transposed),
+          n(mat.n),
+          m(mat.m),
+          mat(std::move(mat.mat)) {
+        mat.is_transposed = false;
+        mat.n = 0;
+        mat.m = 0;
+    }
+
+    matrix &operator=(matrix &&mat) noexcept {
+        if (this != &mat) {
+            this->is_transposed = mat.is_transposed;
+            this->n = mat.n;
+            this->m = mat.m;
+            this->mat = std::move(mat.mat);
+            mat.is_transposed = false;
+            mat.n = 0;
+            mat.m = 0;
+        }
+        return *this;
+    }
+
+    ~matrix(void) = default;
 
     friend matrix operator+(const matrix &lhs, const matrix &rhs) {
         assert(lhs.mat.size() == rhs.mat.size());
@@ -126,17 +154,18 @@ struct matrix {
     }
 
     void transpose(void) {
+        if (this->mat.empty()) return;
         const auto &n = this->mat.size();
         const auto &m = this->mat[0].size();
         matrix tmp(m, n);
-        for (size_t j = 0; j < m; j++) {
-            for (size_t i = 0; i < n; i++) {
+        for (size_t i = 0; i < n; i++) {
+            for (size_t j = 0; j < m; j++) {
                 tmp.mat[j][i] = this->mat[i][j];
             }
         }
-        *this = move(tmp);
-        swap(this->m, this->n);
-        this->is_transposed ^= 1;
+        this->is_transposed = not this->is_transposed;
+        tmp.is_transposed = this->is_transposed;
+        *this = std::move(tmp);
     }
 
     bool is_square(void) {
