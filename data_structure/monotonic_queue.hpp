@@ -15,7 +15,7 @@ template <typename T, typename OP>
 struct monotonic_queue {
    private:
     deque<T> _dq;
-    OP _op;
+    static constexpr OP _op{};
 
    public:
     void push(const T &v) {
@@ -37,3 +37,5 @@ struct monotonic_queue {
         _dq.pop_front();
     }
 };
+constexpr auto op = [](const auto &l, const auto &r) -> bool { return l < r; };
+using mono_queue = monotonic_queue<int, decltype(op)>;
