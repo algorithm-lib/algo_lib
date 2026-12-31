@@ -1,7 +1,5 @@
 #include "../number_theory/long_multiplication.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

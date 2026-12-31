@@ -1,7 +1,5 @@
 #include "../data_structure/ie2d.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

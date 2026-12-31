@@ -1,7 +1,5 @@
 #include "../data_structure/bst.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

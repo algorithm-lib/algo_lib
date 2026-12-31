@@ -1,7 +1,5 @@
 #include "../number_theory/pollard_rho.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

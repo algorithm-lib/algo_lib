@@ -1,8 +1,5 @@
 #include "../data_structure/segment_tree.hpp"
 
-#include <cassert>
-#include <numeric>
-
 #include "test_helpers.hpp"
 
 int main(void) {

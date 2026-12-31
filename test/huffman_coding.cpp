@@ -1,7 +1,5 @@
 #include "../misc/huffman_coding.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

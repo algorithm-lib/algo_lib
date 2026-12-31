@@ -1,7 +1,5 @@
 #include "../number_theory/karatsuba.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

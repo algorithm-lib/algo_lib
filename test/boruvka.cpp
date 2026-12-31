@@ -1,8 +1,5 @@
 #include "../graph/boruvka.hpp"
 
-#include <algorithm>
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

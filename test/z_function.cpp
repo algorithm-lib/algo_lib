@@ -1,7 +1,5 @@
 #include "../string/z_function.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

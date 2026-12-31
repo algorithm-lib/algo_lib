@@ -1,7 +1,5 @@
 #include "../graph/union_find_by_size.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

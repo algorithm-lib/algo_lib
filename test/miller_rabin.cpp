@@ -1,7 +1,5 @@
 #include "../number_theory/miller_rabin.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

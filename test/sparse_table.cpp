@@ -1,8 +1,5 @@
 #include "../data_structure/sparse_table.hpp"
 
-#include <cassert>
-#include <numeric>
-
 #include "test_helpers.hpp"
 
 int main(void) {

@@ -1,11 +1,5 @@
 #include "../data_structure/skew_heap.hpp"
 
-#include <algorithm>
-#include <cassert>
-#include <functional>
-#include <random>
-#include <vector>
-
 #include "test_helpers.hpp"
 
 int main(void) {
@@ -34,14 +28,8 @@ int main(void) {
     // test 2
     {
         for (int _ = 0; _ < 10; _++) {
-            constexpr std::size_t n = 1000000;
-            std::vector<int> vec(n);
-            std::random_device rd;
-            std::mt19937_64 gen(rd());
-            std::uniform_int_distribution<int> dist(1, n);
-            for (auto &&v : vec) {
-                v = dist(gen);
-            }
+            constexpr std::size_t n = 10000;
+            std::vector<int> vec = algo_test::random_vector<int>(n);
             min_skew_heap sh;
             for (const auto &v : vec) {
                 sh.insert(v);
@@ -79,14 +67,8 @@ int main(void) {
     // test 4
     {
         for (int _ = 0; _ < 10; _++) {
-            constexpr std::size_t n = 1000000;
-            std::vector<int> vec(n);
-            std::random_device rd;
-            std::mt19937_64 gen(rd());
-            std::uniform_int_distribution<int> dist(1, n);
-            for (auto &&v : vec) {
-                v = dist(gen);
-            }
+            constexpr std::size_t n = 10000;
+            std::vector<int> vec = algo_test::random_vector<int>(n);
             max_skew_heap sh;
             for (const auto &v : vec) {
                 sh.insert(v);

@@ -1,7 +1,5 @@
 #include "../number_theory/baby_step_giant_step.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

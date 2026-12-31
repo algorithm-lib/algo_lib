@@ -1,7 +1,5 @@
 #include "../graph/hopcroft_karp.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

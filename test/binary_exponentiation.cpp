@@ -1,7 +1,5 @@
 #include "../number_theory/binary_exponentiation.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

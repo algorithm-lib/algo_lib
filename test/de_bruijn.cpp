@@ -1,7 +1,5 @@
 #include "../number_theory/de_bruijn.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

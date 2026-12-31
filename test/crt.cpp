@@ -1,7 +1,5 @@
 #include "../number_theory/crt.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

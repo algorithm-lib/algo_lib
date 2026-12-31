@@ -1,10 +1,5 @@
 #include "../string/rabin_karp.hpp"
 
-#include <algorithm>
-#include <cassert>
-#include <string>
-#include <vector>
-
 #include "test_helpers.hpp"
 
 int main(void) {

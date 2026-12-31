@@ -1,7 +1,5 @@
 #include "../string/levenstein_distance.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

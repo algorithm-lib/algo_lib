@@ -1,7 +1,5 @@
 #include "../misc/parity_of_permutation.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

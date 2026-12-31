@@ -1,7 +1,5 @@
 #include "../graph/bellman_ford.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

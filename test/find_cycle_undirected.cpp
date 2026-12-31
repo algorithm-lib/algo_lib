@@ -1,7 +1,5 @@
 #include "../graph/find_cycle_undirected.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

@@ -1,7 +1,5 @@
 #include "../misc/flood_fill.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

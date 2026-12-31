@@ -1,8 +1,5 @@
 #include "../graph/kosaraju.hpp"
 
-#include <algorithm>
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

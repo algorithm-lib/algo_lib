@@ -1,7 +1,5 @@
 #include "../data_structure/cartesian_tree.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

@@ -1,7 +1,5 @@
 #include "../linear_algebra/matrix.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

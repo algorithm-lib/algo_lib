@@ -1,8 +1,5 @@
 #include "../graph/cacti.hpp"
 
-#include <cassert>
-#include <vector>
-
 #include "test_helpers.hpp"
 
 int main(void) {

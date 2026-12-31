@@ -1,8 +1,5 @@
 #include "../graph/kruscal.hpp"
 
-#include <cassert>
-#include <map>
-
 #include "test_helpers.hpp"
 
 int main(void) {

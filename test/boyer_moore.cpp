@@ -1,7 +1,5 @@
 #include "../string/boyer_moore.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

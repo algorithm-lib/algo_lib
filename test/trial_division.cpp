@@ -1,7 +1,5 @@
 #include "../number_theory/trial_division.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

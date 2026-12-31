@@ -1,8 +1,5 @@
 #include "../number_theory/segmented_sieve.hpp"
 
-#include <algorithm>
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

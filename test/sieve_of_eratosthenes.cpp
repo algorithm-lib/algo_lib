@@ -1,8 +1,5 @@
 #include "../number_theory/sieve_of_eratosthenes.hpp"
 
-#include <algorithm>
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

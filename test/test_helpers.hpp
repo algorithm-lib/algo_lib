@@ -11,10 +11,15 @@
 */
 
 #include <algorithm>
+#include <cassert>
 #include <chrono>
+#include <cstdint>
 #include <exception>
+#include <functional>
 #include <iostream>
 #include <limits>
+#include <map>
+#include <numeric>
 #include <random>
 #include <set>
 #include <string>
@@ -109,6 +114,21 @@ T random_numeric(void) {
 }
 
 template <typename T>
+T random_numeric_positive(void) {
+    static_assert(std::is_arithmetic_v<T>, "Given type is not numeric !!!");
+    auto &&gen = random_engine();
+    if constexpr (std::is_integral_v<T>) {
+        static std::uniform_int_distribution<T> dist(static_cast<T>(1),
+                                                     std::numeric_limits<T>::max());
+        return dist(gen);
+    } else {
+        static std::uniform_real_distribution<T> dist(static_cast<T>(1),
+                                                      std::numeric_limits<T>::max());
+        return dist(gen);
+    }
+}
+
+template <typename T>
 T random_numeric_range(const T &min, const T &max) {
     static_assert(std::is_arithmetic_v<T>, "Given type is not numeric!!!");
     auto &&gen = random_engine();
@@ -130,6 +150,23 @@ std::vector<T> random_vector(const std::size_t &len) {
         if constexpr (std::is_arithmetic_v<T>) {
             res.emplace_back(algo_test::random_numeric<T>());
         } else if constexpr (std::is_same_v<T, std::string>) {
+            res.emplace_back(algo_test::random_string_lowercase(
+                algo_test::random_numeric_range<std::size_t>(0, 100)));
+        }
+    }
+    return res;
+}
+
+template <typename T>
+std::vector<T> random_vector_range(const std::size_t &len, const T &l, const T &r) {
+    static_assert(std::is_arithmetic_v<T> or std::is_same_v<T, std::string>, "Unsupported type!!!");
+    std::vector<T> res;
+    res.reserve(len);
+    for (std::size_t _ = 0; _ < len; _++) {
+        if constexpr (std::is_arithmetic_v<T>) {
+            res.emplace_back(algo_test::random_numeric_range<T>(l, r));
+        } else if constexpr (std::is_same_v<T, std::string>) {
+            // TODO: what to do here?
             res.emplace_back(algo_test::random_string_lowercase(
                 algo_test::random_numeric_range<std::size_t>(0, 100)));
         }

@@ -1,7 +1,5 @@
 #include "../graph/topological_sort.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

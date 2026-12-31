@@ -1,7 +1,5 @@
 #include "../string/aho_corasick.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

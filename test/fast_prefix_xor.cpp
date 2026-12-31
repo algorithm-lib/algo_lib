@@ -1,7 +1,5 @@
 #include "../misc/fast_prefix_xor.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

@@ -1,7 +1,5 @@
 #include "../data_structure/disjoint_sparse_table.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

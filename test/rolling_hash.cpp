@@ -1,7 +1,5 @@
 #include "../string/rolling_hash.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

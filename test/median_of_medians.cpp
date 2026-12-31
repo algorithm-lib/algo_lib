@@ -1,7 +1,5 @@
 #include "../misc/median_of_medians.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

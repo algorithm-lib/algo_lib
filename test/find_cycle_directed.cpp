@@ -1,9 +1,5 @@
 #include "../graph/find_cycle_directed.hpp"
 
-#include <algorithm>
-#include <cassert>
-#include <vector>
-
 #include "test_helpers.hpp"
 
 // TODO: more tests

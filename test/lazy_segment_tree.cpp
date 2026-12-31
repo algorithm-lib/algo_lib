@@ -1,7 +1,5 @@
 #include "../data_structure/lazy_segment_tree.hpp"
 
-#include <cassert>
-
 #include "test_helpers.hpp"
 
 int main(void) {

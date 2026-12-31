@@ -1,9 +1,5 @@
 #include "../graph/edmonds_karp.hpp"
 
-#include <cassert>
-#include <cstdint>
-#include <vector>
-
 #include "test_helpers.hpp"
 
 int main(void) {
