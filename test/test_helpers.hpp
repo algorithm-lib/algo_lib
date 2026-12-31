@@ -118,11 +118,11 @@ T random_numeric_positive(void) {
     static_assert(std::is_arithmetic_v<T>, "Given type is not numeric !!!");
     auto &&gen = random_engine();
     if constexpr (std::is_integral_v<T>) {
-        static std::uniform_int_distribution<T> dist(static_cast<T>(1),
+        static std::uniform_int_distribution<T> dist(static_cast<T>(0),
                                                      std::numeric_limits<T>::max());
         return dist(gen);
     } else {
-        static std::uniform_real_distribution<T> dist(static_cast<T>(1),
+        static std::uniform_real_distribution<T> dist(static_cast<T>(0),
                                                       std::numeric_limits<T>::max());
         return dist(gen);
     }
