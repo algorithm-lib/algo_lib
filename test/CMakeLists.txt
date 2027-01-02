@@ -165,6 +165,9 @@ add_test(NAME Boruvka COMMAND boruvka)
 # Hopcroft-Karp
 add_executable(hopcroft_karp hopcroft_karp.cpp)
 add_test(NAME Hopcroft_Karp COMMAND hopcroft_karp)
+# Hungarian
+add_executable(hungarian hungarian.cpp)
+add_test(NAME Hungarian COMMAND hungarian)
 
 #[===[
 
